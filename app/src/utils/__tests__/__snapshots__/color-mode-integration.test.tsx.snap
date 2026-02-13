@@ -1,0 +1,19 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Color Mode Integration > should render component with theme-responsive colors 1`] = `
+<div
+  class="bg-[var(--background)] text-[var(--foreground)] p-4"
+  style="background-color: rgb(247, 250, 252); color: rgb(74, 85, 104);"
+>
+  Theme colors applied
+</div>
+`;
+
+exports[`Color Mode Integration > should use different colors for light and dark modes 1`] = `
+{
+  "backgroundsDifferent": true,
+  "darkBg": "#1A202C",
+  "lightBg": "#F7FAFC",
+  "textColorsDifferent": true,
+}
+`;

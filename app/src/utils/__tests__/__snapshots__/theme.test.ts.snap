@@ -1,0 +1,28 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Theme > should resolve theme tokens correctly 1`] = `
+{
+  "colors": {
+    "brandGrey": "#F7FAFC",
+    "indigo500": "#667EEA",
+    "paletteGrey100": "#F7FAFC",
+  },
+  "fonts": {
+    "body": "'Noto Sans', sans-serif",
+    "heading": "'Noto Sans', sans-serif",
+  },
+}
+`;
+
+exports[`Theme > should support color mode responsive styles 1`] = `
+{
+  "--bg-currentcolor": "#F7FAFC",
+  ".dark &, .dark .chakra-theme:not(.light) &": {
+    "--bg-currentcolor": "#1A202C",
+    "background": "#1A202C",
+    "color": "#FFFFFF",
+  },
+  "background": "#F7FAFC",
+  "color": "#4A5568",
+}
+`;

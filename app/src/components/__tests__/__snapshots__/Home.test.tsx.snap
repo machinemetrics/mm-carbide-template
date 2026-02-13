@@ -1,0 +1,245 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Home > should render with correct layout structure 1`] = `
+<div
+  class="flex-1 flex items-center justify-center p-8"
+>
+  <div
+    class="max-w-2xl w-full space-y-8"
+  >
+    <div
+      class="text-center space-y-4"
+    >
+      <div
+        class="flex justify-center"
+      >
+        <span
+          class="inline-flex items-center justify-center rounded-md border px-2 py-0.5 text-xs font-medium w-fit whitespace-nowrap shrink-0 [&>svg]:size-3 gap-1 [&>svg]:pointer-events-none focus-visible:border-ring focus-visible:ring-ring/50 focus-visible:ring-[3px] aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive transition-[color,box-shadow] overflow-hidden border-transparent bg-secondary text-secondary-foreground [a&]:hover:bg-secondary/90"
+          data-slot="badge"
+        >
+          Welcome to Carbide
+        </span>
+      </div>
+      <h1
+        class="text-4xl font-bold tracking-tight text-foreground"
+      >
+        Happy Coding
+      </h1>
+      <p
+        class="text-xl text-muted-foreground"
+      >
+        Your development environment is ready to go
+      </p>
+    </div>
+    <div
+      class="grid grid-cols-1 md:grid-cols-2 gap-6"
+    >
+      <div
+        class="bg-card border border-border rounded-lg p-6 space-y-3"
+      >
+        <div
+          class="flex items-center gap-2"
+        >
+          <div
+            class="w-2 h-2 rounded-full"
+            style="background-color: rgb(16, 185, 129);"
+          />
+          <h3
+            class="font-semibold text-foreground"
+          >
+            Ready to Build
+          </h3>
+        </div>
+        <p
+          class="text-sm text-muted-foreground"
+        >
+          All dependencies are installed and configured. Start building your next great application with our modern stack.
+        </p>
+      </div>
+      <div
+        class="bg-card border border-border rounded-lg p-6 space-y-3"
+      >
+        <div
+          class="flex items-center gap-2"
+        >
+          <div
+            class="w-2 h-2 rounded-full"
+            style="background-color: rgb(59, 130, 246);"
+          />
+          <h3
+            class="font-semibold text-foreground"
+          >
+            Modern Stack
+          </h3>
+        </div>
+        <p
+          class="text-sm text-muted-foreground"
+        >
+          Built with React, TypeScript, Tailwind CSS, and the latest technologies.
+        </p>
+      </div>
+    </div>
+    <div
+      class="bg-card border border-border rounded-lg p-6"
+    >
+      <h3
+        class="font-semibold text-foreground mb-4"
+      >
+        Available Commands
+      </h3>
+      <div
+        class="grid grid-cols-1 md:grid-cols-2 gap-3 text-sm"
+      >
+        <div
+          class="flex flex-col gap-1"
+        >
+          <code
+            class="bg-muted px-2 py-1 rounded text-xs font-mono"
+          >
+            npm start
+          </code>
+          <span
+            class="text-muted-foreground text-xs"
+          >
+            Start development server on port 3000
+          </span>
+        </div>
+        <div
+          class="flex flex-col gap-1"
+        >
+          <code
+            class="bg-muted px-2 py-1 rounded text-xs font-mono"
+          >
+            npm run build
+          </code>
+          <span
+            class="text-muted-foreground text-xs"
+          >
+            Build for production
+          </span>
+        </div>
+        <div
+          class="flex flex-col gap-1"
+        >
+          <code
+            class="bg-muted px-2 py-1 rounded text-xs font-mono"
+          >
+            npm run serve
+          </code>
+          <span
+            class="text-muted-foreground text-xs"
+          >
+            Preview production build
+          </span>
+        </div>
+        <div
+          class="flex flex-col gap-1"
+        >
+          <code
+            class="bg-muted px-2 py-1 rounded text-xs font-mono"
+          >
+            npm run type-check
+          </code>
+          <span
+            class="text-muted-foreground text-xs"
+          >
+            Run TypeScript type checking
+          </span>
+        </div>
+        <div
+          class="flex flex-col gap-1"
+        >
+          <code
+            class="bg-muted px-2 py-1 rounded text-xs font-mono"
+          >
+            npm run lint
+          </code>
+          <span
+            class="text-muted-foreground text-xs"
+          >
+            Check code quality with ESLint
+          </span>
+        </div>
+        <div
+          class="flex flex-col gap-1"
+        >
+          <code
+            class="bg-muted px-2 py-1 rounded text-xs font-mono"
+          >
+            npm run lint:fix
+          </code>
+          <span
+            class="text-muted-foreground text-xs"
+          >
+            Auto-fix linting issues
+          </span>
+        </div>
+        <div
+          class="flex flex-col gap-1"
+        >
+          <code
+            class="bg-muted px-2 py-1 rounded text-xs font-mono"
+          >
+            npm test
+          </code>
+          <span
+            class="text-muted-foreground text-xs"
+          >
+            Run all tests
+          </span>
+        </div>
+        <div
+          class="flex flex-col gap-1"
+        >
+          <code
+            class="bg-muted px-2 py-1 rounded text-xs font-mono"
+          >
+            npm run test:coverage
+          </code>
+          <span
+            class="text-muted-foreground text-xs"
+          >
+            Run tests with coverage report
+          </span>
+        </div>
+        <div
+          class="flex flex-col gap-1"
+        >
+          <code
+            class="bg-muted px-2 py-1 rounded text-xs font-mono"
+          >
+            npm run test:watch
+          </code>
+          <span
+            class="text-muted-foreground text-xs"
+          >
+            Run tests in watch mode
+          </span>
+        </div>
+      </div>
+    </div>
+    <div
+      class="flex flex-col sm:flex-row gap-4 justify-center"
+    >
+      <a
+        class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium transition-all disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg:not([class*='size-'])]:size-4 shrink-0 [&_svg]:shrink-0 outline-none focus-visible:border-ring focus-visible:ring-ring/50 focus-visible:ring-[3px] aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive bg-primary text-primary-foreground hover:bg-primary/90 h-9 px-4 py-2 has-[>svg]:px-3"
+        data-slot="button"
+        href="https://machinemetrics.atlassian.net/wiki/spaces/~279526106/pages/882540669/Building+MachineMetrics+Apps"
+        rel="noopener noreferrer"
+        target="_blank"
+      >
+        Building MachineMetrics Apps
+      </a>
+      <a
+        class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium transition-all disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg:not([class*='size-'])]:size-4 shrink-0 [&_svg]:shrink-0 outline-none focus-visible:border-ring focus-visible:ring-ring/50 focus-visible:ring-[3px] aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive border bg-background shadow-xs hover:bg-accent hover:text-accent-foreground dark:bg-input/30 dark:border-input dark:hover:bg-input/50 h-9 px-4 py-2 has-[>svg]:px-3"
+        data-slot="button"
+        href="https://github.com/machinemetrics/mm-react-components"
+        rel="noopener noreferrer"
+        target="_blank"
+      >
+        View Carbide Documentation
+      </a>
+    </div>
+  </div>
+</div>
+`;

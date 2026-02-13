@@ -1,0 +1,15 @@
+services:
+  mm-carbide-app:
+    build:
+      context: .
+      target: development
+    cap_drop:
+      - ALL
+    volumes:
+      - ./src:/app/src
+      - ./index.html:/app/index.html
+      - ./public:/app/public
+      - ./vite.config.ts:/app/vite.config.ts
+      - ./public/default.json:/etc/config/default.json
+    ports:
+      - '3000:3000'

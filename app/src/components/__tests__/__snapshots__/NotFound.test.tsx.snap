@@ -1,0 +1,13 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`NotFound > should render with correct layout structure 1`] = `
+<div
+  class="flex-1 flex items-center justify-center"
+>
+  <h1
+    class="text-2xl font-bold"
+  >
+    Page Not Found
+  </h1>
+</div>
+`;
