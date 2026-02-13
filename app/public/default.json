@@ -1,5 +1,5 @@
 {
   "releaseStage": "production",
-  "clientId": "cb309fd9407cd5a42002b8e9ac173b26",
-  "clientSecret": "a656b6282a350ff5cacbf2475215e59a0c7cb70041ae9d41"
+  "clientId": "OAUTH_CLIENT_ID_HERE",
+  "clientSecret": "OAUTH_CLIENT_SECRET_HERE"
 }
